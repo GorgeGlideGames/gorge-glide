@@ -8,7 +8,7 @@ A small browser game inspired by New River Gorge, West Virginia. Fly a chalk bag
 
 Choose a style, then select **Start run**. Tap the game, press **Space**, or press **Arrow Up** to climb. Clear each pair of cliffs for a point. Your personal best is saved in your browser, and **Share best score** creates a challenge link for friends.
 
-The cliffs scroll faster with every point, gradually reaching twice the starting speed. Each new run starts at the original speed.
+The cliffs scroll faster with every point, reaching twice the starting speed at 38 points. After 38 points, newly appearing gaps narrow by 2 pixels per point, from 168 to a minimum of 120 pixels at 62 points. Gaps already on screen keep their size. Each new run starts at the original speed and gap size.
 
 ## Run locally
 
