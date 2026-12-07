@@ -1,0 +1,13 @@
+# Local artwork review pages and approval captures
+art-review/
+
+# Local configuration and credentials
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Temporary visual checks
+_art-smoke.html
+_props-preview.html
